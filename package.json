@@ -1,0 +1,27 @@
+{
+  "name": "score-gap-disambiguation-gate-file-tools",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A margin-of-victory abstention gate that converts ambiguous destructive file operations into a single disambiguation dialogue turn while leaving unambiguous operations fully autonomous.",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/score-gap-disambiguation-gate-file-tools",
+  "keywords": [
+    "score-gap abstention",
+    "fuzzy reference resolution",
+    "destructive tool gating",
+    "dependency-injection fan-in",
+    "margin-of-victory gate",
+    "disambiguation turn",
+    "LLM tool execution",
+    "audit-logged resolution"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Cross-Store Fuzzy Reference Resolver with Score-Gap Disambiguation Gate for Destructive LLM Tool Calls"
+abstract: >-
+  This defensive publication discloses a mechanism by which an LLM-driven agent resolves natural-language file references across heterogeneous stores (RAG uploads, a document Library, a Canvas workspace, and the root filesystem) through dependency-injected accessors, ranks candidates with a fixed, explainable heuristic similarity cascade and a recency tie-break, and then gates only destructive operations (rename, delete, move) behind a score-gap disambiguation test. The novel element is margin-of-victory abstention: a destructive tool call executes autonomously when the top candidate beats the runner-up by at least a configured margin, but abstains — returning a structured disambiguation turn rather than acting — when the margin is smaller. Read-only operations never abstain. Every resolution outcome is audit-logged. The disclosure is enabling, dated 2026-07-03, and dedicated as public prior art (AGPL-3.0-or-later plus commercial) to bar patenting of the described method. Empirically-tuned constants are withheld as trade secret; the method is fully practicable without them. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - score-gap abstention
+  - fuzzy reference resolution
+  - destructive tool gating
+  - dependency-injection fan-in
+  - margin-of-victory gate
+  - disambiguation turn
+  - LLM tool execution
+  - audit-logged resolution
+repository-code: "https://github.com/gusitllc/score-gap-disambiguation-gate-file-tools"
